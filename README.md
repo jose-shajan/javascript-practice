@@ -31,10 +31,13 @@ This repository is actively updated as I continue learning JavaScript.
 
 **Josekutty Shajan**
 
-🌐 Portfolio  
+🌐 **Portfolio**  
 https://jose-shajan.github.io/my_portfolio/
 
-💼 GitHub  
+💼 **LinkedIn**  
+https://www.linkedin.com/in/josekutty-shajan/
+
+🐙 **GitHub**  
 https://github.com/jose-shajan
 
 ---

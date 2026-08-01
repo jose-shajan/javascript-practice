@@ -35,7 +35,7 @@ This repository is actively updated as I continue learning JavaScript.
 https://jose-shajan.github.io/my_portfolio/
 
 💼 **LinkedIn**  
-https://www.linkedin.com/in/josekutty-shajan/
+https://www.linkedin.com/in/josekutty-shajan-13962236a/
 
 🐙 **GitHub**  
 https://github.com/jose-shajan

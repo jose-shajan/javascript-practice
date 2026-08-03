@@ -17,7 +17,7 @@ A simple counter application built using HTML, CSS, and JavaScript.
 https://jose-shajan.github.io/javascript-practice/counter/
 
 
-### 🔢 Number Guessing Game
+### 🎲 Number Guessing Game
 A simple and interactive number guessing game with unlimited attempts.
 
 **Live Demo**

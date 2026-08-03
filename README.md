@@ -16,11 +16,20 @@ A simple counter application built using HTML, CSS, and JavaScript.
 **Live Demo**
 https://jose-shajan.github.io/javascript-practice/counter/
 
+
 ### 🔢 Number Guessing Game
 A simple and interactive number guessing game with unlimited attempts.
 
 **Live Demo**
 https://jose-shajan.github.io/javascript-practice/numberGuessingGame/
+
+
+### 🌡️ Temperature Converter
+A program that converts temperatures between Celsius and Fahrenheit.
+
+**Live Demo**
+https://jose-shajan.github.io/javascript-practice/temperatureConverter/
+
 
 ## 🚀 More Projects Coming Soon
 
